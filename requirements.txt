@@ -1,0 +1,5 @@
+# R Package Dependencies for Market Basket Analysis
+# Install with: install.packages(c("arules", "arulesViz"))
+
+arules>=1.7-5
+arulesViz>=1.5-3
